@@ -1,0 +1,387 @@
+[
+  {
+    "id": 1,
+    "category": "Admission",
+    "question": "How do I apply for undergraduate admission?",
+    "alternate_questions": [
+      "Where can I submit my admission application?",
+      "How to apply for bachelor degree?",
+      "Undergraduate application process",
+      "What are the steps for freshman application?"
+    ],
+    "answer": "You can apply for undergraduate admission online through our official Student Admissions Portal. Create an account, fill out the application form, upload your high school transcripts and ID, and submit before the application deadline."
+  },
+  {
+    "id": 2,
+    "category": "Admission",
+    "question": "What are the general admission requirements?",
+    "alternate_questions": [
+      "What documents do I need to get admitted?",
+      "Undergraduate entry criteria",
+      "What are the minimum requirements for admission?",
+      "Admission eligibility"
+    ],
+    "answer": "Applicants must provide certified high school transcripts (minimum GPA 2.5 on a 4.0 scale), proof of English proficiency (TOEFL/IELTS or equivalent), a copy of a valid national ID or passport, and two letters of recommendation for competitive programs."
+  },
+  {
+    "id": 3,
+    "category": "Admission",
+    "question": "When is the application deadline for the fall semester?",
+    "alternate_questions": [
+      "Fall admission deadline",
+      "Until when can I apply for fall term?",
+      "What is the last date to submit fall application?",
+      "When do applications close for autumn semester?"
+    ],
+    "answer": "The regular application deadline for the fall semester is July 31st. Late applications may be accepted until August 15th with an additional late processing fee, subject to seat availability."
+  },
+  {
+    "id": 4,
+    "category": "Admission",
+    "question": "Can I transfer credits from another university?",
+    "alternate_questions": [
+      "How do credit transfers work?",
+      "Can I transfer my previous courses?",
+      "Transfer student credit evaluation",
+      "Will my credits from community college count?"
+    ],
+    "answer": "Yes, transfer students can transfer up to 50% of their degree credits. Courses must have a minimum grade of 'C' (or 2.0 GPA equivalent) and have matching course descriptions approved by the academic department."
+  },
+  {
+    "id": 5,
+    "category": "Registration",
+    "question": "How do I register for courses for the upcoming semester?",
+    "alternate_questions": [
+      "How can I enroll in classes?",
+      "Where do I sign up for my semester subjects?",
+      "Course registration procedure",
+      "Steps to register for classes on portal"
+    ],
+    "answer": "Log in to the Student Information System (SIS), navigate to 'Course Enrollment', select your academic term, add your desired course sections to your cart after clearing prerequisite checks, and click 'Complete Registration'."
+  },
+  {
+    "id": 6,
+    "category": "Registration",
+    "question": "What is the add/drop period for courses?",
+    "alternate_questions": [
+      "When can I add or drop a class?",
+      "Add drop deadline",
+      "How long do I have to change my registered classes?",
+      "Last day to drop a class without penalty"
+    ],
+    "answer": "The official add/drop period lasts for the first two weeks of each semester. During this timeframe, you can modify your course schedule without academic penalty or record of withdrawal on your transcript."
+  },
+  {
+    "id": 7,
+    "category": "Registration",
+    "question": "What should I do if a course section is full?",
+    "alternate_questions": [
+      "Can I join a waitlist for full classes?",
+      "How to register for a closed class?",
+      "Class is full, what are my options?",
+      "Course overload or waitlist request"
+    ],
+    "answer": "If a course section is full, you can join the electronic waitlist via the portal. If a seat opens up, students on the waitlist are automatically enrolled in sequential order. You may also contact the department chair for instructor consent overload."
+  },
+  {
+    "id": 8,
+    "category": "Registration",
+    "question": "What are prerequisites and can they be waived?",
+    "alternate_questions": [
+      "Can I take a course without meeting its prerequisites?",
+      "How to request a prerequisite override?",
+      "Prerequisite requirements waiver",
+      "Can advisor waive prerequisite?"
+    ],
+    "answer": "Prerequisites are foundation courses required prior to enrolling in advanced courses. In special circumstances, you may request a prerequisite waiver form signed by your academic advisor and the course instructor."
+  },
+  {
+    "id": 9,
+    "category": "Tuition Fees",
+    "question": "How can I pay my tuition fees?",
+    "alternate_questions": [
+      "What payment methods are accepted for tuition?",
+      "Where to pay university fees?",
+      "Can I pay tuition online with credit card?",
+      "Tuition fee payment channels"
+    ],
+    "answer": "Tuition can be paid online via credit/debit card on the Student Financial Portal, through direct bank wire transfer, or in person at the University Cashier's Office using bank draft or check."
+  },
+  {
+    "id": 10,
+    "category": "Tuition Fees",
+    "question": "Is there an installment payment plan for tuition?",
+    "alternate_questions": [
+      "Can I pay my tuition in installments?",
+      "Tuition installment options",
+      "How to split tuition payments across months?",
+      "Deferred payment plan"
+    ],
+    "answer": "Yes, the university offers a 3-installment payment plan per semester. An initial 40% deposit is required upon registration, followed by two equal payments of 30% spaced 30 and 60 days into the term."
+  },
+  {
+    "id": 11,
+    "category": "Tuition Fees",
+    "question": "What scholarships or financial aid opportunities are available?",
+    "alternate_questions": [
+      "How can I apply for scholarship?",
+      "Are there grants or financial aid?",
+      "Merit-based scholarships criteria",
+      "Need-based financial aid"
+    ],
+    "answer": "We offer academic merit scholarships (up to 50% tuition waiver for GPA above 3.8), athletic scholarships, need-based grants, and campus work-study programs. Apply through the Financial Aid Office before June 15th."
+  },
+  {
+    "id": 12,
+    "category": "Tuition Fees",
+    "question": "What is the tuition refund policy if I withdraw?",
+    "alternate_questions": [
+      "Can I get a refund if I withdraw from university?",
+      "Tuition refund schedule",
+      "How much money do I get back if I drop out?",
+      "Refund percentage after semester starts"
+    ],
+    "answer": "100% refund is issued for withdrawals completed before the first day of classes. 80% is refunded during the first week, 50% during the second week, and no refunds are granted after the second week of the semester."
+  },
+  {
+    "id": 13,
+    "category": "Exams",
+    "question": "Where can I view the final exam schedule?",
+    "alternate_questions": [
+      "When are final exams scheduled?",
+      "How to check final examination dates and rooms?",
+      "Final exam timetable",
+      "Exam schedule release date"
+    ],
+    "answer": "The final exam schedule is published by the Registrar's Office 4 weeks before the exam period. You can view your personalized exam timetable with dates, times, and room allocations under 'Exam Schedule' in your student portal."
+  },
+  {
+    "id": 14,
+    "category": "Exams",
+    "question": "What happens if I have an exam scheduling conflict?",
+    "alternate_questions": [
+      "I have two exams at the same time, what to do?",
+      "Exam overlap resolution",
+      "What if I have three exams in one day?",
+      "Exam clash procedure"
+    ],
+    "answer": "If you have two exams scheduled at the same time or three exams within a 24-hour window, submit an Exam Conflict Form to the Registrar's Office at least two weeks prior to the examination week for rescheduling."
+  },
+  {
+    "id": 15,
+    "category": "Exams",
+    "question": "What is the policy for missing an exam due to illness or emergency?",
+    "alternate_questions": [
+      "What if I get sick during final exams?",
+      "Can I take a makeup exam?",
+      "Excused absence for exam",
+      "Medical excuse for missing test"
+    ],
+    "answer": "If you miss an exam due to a documented medical emergency or illness, you must notify your instructor and submit a certified medical report to the Academic Affairs Office within 48 hours to be considered for a makeup exam."
+  },
+  {
+    "id": 16,
+    "category": "Exams",
+    "question": "How can I appeal an exam grade?",
+    "alternate_questions": [
+      "Can I contest my final grade?",
+      "Grade appeal procedure",
+      "How do I request a grade review?",
+      "How to dispute an exam mark?"
+    ],
+    "answer": "To appeal a grade, first discuss your evaluation with your instructor within 7 days of grade publication. If unresolved, submit a formal Grade Appeal Form along with coursework evidence to the Department Chair within 14 days."
+  },
+  {
+    "id": 17,
+    "category": "Schedules",
+    "question": "Where can I find the official academic calendar?",
+    "alternate_questions": [
+      "When do semesters start and end?",
+      "University academic calendar",
+      "Holiday schedule and semester dates",
+      "Where to check important term dates?"
+    ],
+    "answer": "The official academic calendar is available on the university website under the 'Academics' menu and on your student portal. It lists term start and end dates, holidays, exam weeks, and registration periods."
+  },
+  {
+    "id": 18,
+    "category": "Schedules",
+    "question": "How do I check my daily lecture schedule?",
+    "alternate_questions": [
+      "Where is my class schedule?",
+      "How to see my timetable for the week?",
+      "Lecture rooms and timings",
+      "My weekly class schedule"
+    ],
+    "answer": "You can view your weekly class timetable on the Student Portal or mobile app under 'My Schedule'. It provides exact days, lecture times, campus building names, and room numbers."
+  },
+  {
+    "id": 19,
+    "category": "Schedules",
+    "question": "When are the upcoming semester holidays and breaks?",
+    "alternate_questions": [
+      "When is spring break?",
+      "Winter holiday dates",
+      "When does the university close for public holidays?",
+      "Midterm vacation dates"
+    ],
+    "answer": "Holiday dates, including spring break, winter break, and national public holidays, are outlined in the university Academic Calendar available online. Campus administrative offices remain closed on official public holidays."
+  },
+  {
+    "id": 20,
+    "category": "Certificates",
+    "question": "How do I request an official academic transcript?",
+    "alternate_questions": [
+      "Where can I order my official transcript?",
+      "How to get a certified copy of my transcript?",
+      "Official transcript request procedure",
+      "Transcript ordering fee and process"
+    ],
+    "answer": "You can request an official transcript electronically via the Student Records page on the portal. Electronic transcripts (e-transcripts) are processed within 24-48 hours; printed official copies can be collected or mailed via courier."
+  },
+  {
+    "id": 21,
+    "category": "Certificates",
+    "question": "How can I obtain an Enrollment Verification letter or student certificate?",
+    "alternate_questions": [
+      "How do I prove I am an enrolled student?",
+      "Enrollment certificate request",
+      "To whom it may concern certificate for visa or bank",
+      "Student status proof letter"
+    ],
+    "answer": "Active students can generate an instant, digitally signed Enrollment Verification Certificate directly from the Student Portal under 'Certificates & Letters'. It is recognized by embassies, banks, and health insurers."
+  },
+  {
+    "id": 22,
+    "category": "Certificates",
+    "question": "When and how do I receive my graduation diploma?",
+    "alternate_questions": [
+      "How to get my degree certificate?",
+      "Graduation diploma collection",
+      "When will graduation degrees be distributed?",
+      "Where can I pick up my bachelor certificate?"
+    ],
+    "answer": "Graduation diplomas are issued 4 to 6 weeks after official degree conferral at commencement. Graduates may pick them up at the Registrar's Office with valid photo ID or request tracked international postal delivery."
+  },
+  {
+    "id": 23,
+    "category": "Certificates",
+    "question": "How do I replace a lost diploma or degree certificate?",
+    "alternate_questions": [
+      "I lost my degree certificate, can I get a replacement?",
+      "Duplicate diploma request",
+      "How to replace damaged graduation certificate?",
+      "Replacement degree procedure"
+    ],
+    "answer": "To request a duplicate diploma, submit a Diploma Replacement Form through the Registrar's Office with a notarized statement of loss, a government ID copy, and the standard re-issuance fee of $50."
+  },
+  {
+    "id": 24,
+    "category": "Technical Support",
+    "question": "How do I reset my student portal or email password?",
+    "alternate_questions": [
+      "I forgot my password, how to reset it?",
+      "Student account password reset",
+      "Can't log in to university email",
+      "How to change my student portal password?"
+    ],
+    "answer": "Click 'Forgot Password' on the student portal login page, enter your student ID or recovery email address, and follow the password reset link sent to your registered personal email or phone number via SMS."
+  },
+  {
+    "id": 25,
+    "category": "Technical Support",
+    "question": "How do I connect to campus Wi-Fi?",
+    "alternate_questions": [
+      "How to join university Wi-Fi network?",
+      "Campus wireless internet setup",
+      "Wi-Fi login credentials",
+      "How do I log into eduroam or student Wi-Fi?"
+    ],
+    "answer": "Select the 'Campus-Secure' or 'eduroam' Wi-Fi network on your device. When prompted, enter your full student email address (e.g. s12345@univ.edu) and your active student account password, then accept the digital security certificate."
+  },
+  {
+    "id": 26,
+    "category": "Technical Support",
+    "question": "How can I access our virtual learning system (Moodle / Canvas / Blackboard)?",
+    "alternate_questions": [
+      "Where can I find lecture materials and course notes?",
+      "How to log in to Blackboard or Canvas LMS?",
+      "Virtual classroom login",
+      "LMS student portal access"
+    ],
+    "answer": "You can access the learning management system (LMS) at lms.univ.edu or via the Quick Links menu on the main university website using your single-sign-on (SSO) student credentials."
+  },
+  {
+    "id": 27,
+    "category": "Technical Support",
+    "question": "How do I contact the IT Helpdesk for computer or software issues?",
+    "alternate_questions": [
+      "IT support contact details",
+      "How to reach university tech support?",
+      "Help desk phone number and email",
+      "Where is the campus IT helpdesk located?"
+    ],
+    "answer": "You can contact the IT Helpdesk via email at ithelpdesk@univ.edu, phone at (555) 019-4357, or visit the Helpdesk walk-in center on the 1st floor of the Central University Library, open Monday through Friday 8 AM to 6 PM."
+  },
+  {
+    "id": 28,
+    "category": "Student Life",
+    "question": "How do I get or renew my Student ID card?",
+    "alternate_questions": [
+      "Where can I get my university card?",
+      "Lost campus ID card replacement",
+      "How to issue my physical student card?",
+      "Student ID office location"
+    ],
+    "answer": "New students can upload a passport-style photo via the portal and collect their physical student ID card from the Campus Security & Card Services Office during orientation week. Replacements for lost cards cost $15."
+  },
+  {
+    "id": 29,
+    "category": "Student Life",
+    "question": "How do I apply for on-campus student housing or dorms?",
+    "alternate_questions": [
+      "Where can I apply for university dorms?",
+      "Campus residence application",
+      "Student accommodation application process",
+      "How to get a dorm room?"
+    ],
+    "answer": "On-campus housing applications open in March for the upcoming academic year. Submit your application through the Housing Portal, pay the room deposit, and indicate your room and roommate preferences."
+  },
+  {
+    "id": 30,
+    "category": "Student Life",
+    "question": "What are the university library opening hours and borrowing rules?",
+    "alternate_questions": [
+      "When is the library open?",
+      "Library timings and book checkout limits",
+      "Can students borrow laptops from the library?",
+      "Library study room reservations"
+    ],
+    "answer": "The Central Library is open 24/7 during midterm and final exam weeks, and from 7:30 AM to 11:00 PM on regular weekdays. Undergraduates may borrow up to 10 books for 21 days with their student ID."
+  },
+  {
+    "id": 31,
+    "category": "Student Life",
+    "question": "What health and mental wellness counseling services are provided?",
+    "alternate_questions": [
+      "Is there a campus clinic or medical center?",
+      "How to book an appointment with a counselor?",
+      "Psychological counseling for students",
+      "Campus health clinic services"
+    ],
+    "answer": "The Student Health & Wellness Center provides free primary medical consultations, emergency first aid, and confidential mental health counseling. Appointments can be scheduled online or via walk-in during clinic hours."
+  },
+  {
+    "id": 32,
+    "category": "Student Life",
+    "question": "How can I join student clubs and extracurricular organizations?",
+    "alternate_questions": [
+      "How to get involved in campus student activities?",
+      "Student club list and registration",
+      "Where can I find student associations?",
+      "Student union societies"
+    ],
+    "answer": "You can explore more than 60 student clubs during Club Fair Week at the start of each semester or browse and join organizations anytime through the Student Life Portal (studentlife.univ.edu)."
+  }
+]
+
